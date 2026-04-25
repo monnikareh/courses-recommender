@@ -1,0 +1,6 @@
+[submodule "subjects-recommender_frontend"]
+	path = subjects-recommender_frontend
+	url = https://github.com/monnikareh/subjects-recommender_frontend.git
+[submodule "subjects-recommender_backend"]
+	path = subjects-recommender_backend
+	url = https://github.com/monnikareh/subjects-recommender_backend.git
